@@ -88,6 +88,10 @@ svg {
 }
 
 /* ---------- hero ---------- */
+.hero-wrap {
+  position: relative;
+  overflow: hidden;
+}
 .hero {
   position: relative;
   z-index: 2;

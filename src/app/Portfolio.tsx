@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { content, type Lang } from "./content";
+import { BackgroundPaths } from "@/components/ui/background-paths";
 import aboutPhoto from "../../public/about-alicia.jpg";
 
 export default function Portfolio() {
@@ -54,7 +55,9 @@ export default function Portfolio() {
       </div>
 
       {/* HERO */}
-      <header className="hero">
+      <div className="hero-wrap">
+        <BackgroundPaths />
+        <header className="hero">
         <div className="eyebrow">
           <span>{t.eyebrow}</span>
         </div>
@@ -72,7 +75,8 @@ export default function Portfolio() {
             </div>
           ))}
         </div>
-      </header>
+        </header>
+      </div>
 
       {/* ABOUT */}
       <section id="about">
