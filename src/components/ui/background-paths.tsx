@@ -12,7 +12,7 @@ function FloatingPaths({ position }: { position: number }) {
     } ${343 - i * 6}C${616 - i * 5 * position} ${470 - i * 6} ${
       684 - i * 5 * position
     } ${875 - i * 6} ${684 - i * 5 * position} ${875 - i * 6}`,
-    width: 0.7 + i * 0.05,
+    width: 0.5,
   }));
 
   return (
@@ -30,11 +30,11 @@ function FloatingPaths({ position }: { position: number }) {
             d={path.d}
             stroke="currentColor"
             strokeWidth={path.width}
-            strokeOpacity={0.2 + path.id * 0.025}
-            initial={{ pathLength: 0.3, opacity: 0.8 }}
+            strokeOpacity={0.08 + path.id * 0.012}
+            initial={{ pathLength: 0.3, opacity: 0.3 }}
             animate={{
               pathLength: 1,
-              opacity: [0.5, 0.9, 0.5],
+              opacity: [0.15, 0.35, 0.15],
               pathOffset: [0, 1, 0],
             }}
             transition={{
