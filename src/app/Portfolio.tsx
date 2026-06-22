@@ -1,10 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { content, type Lang } from "./content";
 import { BackgroundPaths } from "@/components/ui/background-paths";
-import aboutPhoto from "../../public/about-alicia.jpg";
 
 export default function Portfolio() {
   const [lang, setLang] = useState<Lang>("es");
@@ -86,18 +84,6 @@ export default function Portfolio() {
           <span className="sec-rule" />
         </div>
         <div className="about-grid">
-          <div className="about-photo-col">
-            <div className="about-photo">
-              <Image
-                src={aboutPhoto}
-                alt="Alicia Pedreira Souto"
-                placeholder="blur"
-                fill
-                sizes="(max-width: 860px) 240px, 320px"
-              />
-            </div>
-            <div className="about-caption">{t.about.caption}</div>
-          </div>
           <div className="about-text">
             {t.about.paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
